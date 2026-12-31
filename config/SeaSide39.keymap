@@ -92,10 +92,10 @@
 
         NUMBER {
             bindings = <
-&kp N1   &kp N2            &kp N3              &kp NUMBER_4     &kp N5                            &kp N6          &kp N7          &kp N8        &kp N9           &kp N0
-&trans   &trans            &trans              &trans           &trans                            &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &kp LC(Q)
-&kp F11  &kp LC(UP_ARROW)  &kp LC(DOWN_ARROW)  &kp EXCLAMATION  &kp QUESTION                      &trans          &trans          &trans        &trans           &kp LC(LS(C))
-&trans   &trans            &trans              &trans           &trans        &trans      &trans  &trans                                                         &trans
+&kp N1   &kp N2            &kp N3              &kp NUMBER_4     &kp N5                                  &kp N6          &kp N7          &kp N8        &kp N9           &kp N0
+&trans   &trans            &trans              &trans           &trans                                  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW  &kp RIGHT_ARROW  &kp LC(Q)
+&kp F11  &kp LC(UP_ARROW)  &kp LC(DOWN_ARROW)  &kp EXCLAMATION  &kp QUESTION                            &trans          &trans          &trans        &trans           &kp LC(LS(C))
+&trans   &trans            &trans              &trans           &bt BT_SEL 0  &bt BT_SEL 1      &trans  &trans                                                         &trans
             >;
         };
 
